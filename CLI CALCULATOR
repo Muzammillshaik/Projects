@@ -1,0 +1,38 @@
+def add(a, b):
+    return a+b
+def sub(a,b):
+    return a-b
+def mul(a,b):
+    return a*b
+def div(a,b):
+    if b==0:
+        return ' error: a is not divisible by 0'
+    return a/b
+print('... simple CLI Calculator ...')
+
+while True:
+    print('select choice:')
+    print('1. add(+)')
+    print('2. sub(-)')
+    print('3. mul(*)')
+    print('4. Div(/)')
+    print('5. Exit')
+    choice=input('Enter choce:')
+
+    if choice=='5':
+        print('exiting')
+        break
+    if choice not in ['1','2','3','4']:
+        print('invalid choice')
+        continue
+    num1=float(input('num1:'))
+    num2=float(input('num2:'))
+
+    if choice=='1':
+        print('Resule:', add(num1,num2))
+    elif choice=='2':
+        print('result:', sub(num1,num2))
+    elif choice=='3':
+        print('result:', mul(num1,num2))
+    elif choice=='4':
+        print('result:', div(num1,num2))
